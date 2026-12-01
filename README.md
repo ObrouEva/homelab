@@ -41,7 +41,7 @@ flowchart LR
 |---|---|---|
 | [01 — Know your server & Proxmox](semaine-01/) | 01 Hardware inventory · 02 Proxmox install · 03 Proxmox administration · 03b Server relocation | ✅ Done |
 | [02 — Virtual machines](semaine-02/) | 04 Debian VM ✅ · 05 Second Linux VM ✅ · 06 Snapshots ✅ | ✅ Done |
-| 03 — Linux command line | 07 File structure · 08 Users & permissions · 09 First Bash script | ⏳ Next |
+| [03 — Linux command line](semaine-03/) | 07 File structure 🟡 · 08 Users & permissions · 09 First Bash script | 🟡 In progress |
 | 04 — Remote administration | 10 SSH keys · 11 Services & logs · 12 Automated maintenance | 🔜 |
 | 05 — Linux networking | 13 Network map · 14 VM-to-VM · 15 Isolated network | 🔜 |
 | 06 — Hosting services | 16 Nginx · 17 LXC container · 18 Linux firewall | 🔜 |
@@ -64,6 +64,7 @@ semaine-NN/            one folder per week (Phase 1)
     README.md          Objective · Steps · Commands · Tests · Problems & fixes · Result
     screenshots/
 docs/diagrams/         architecture diagrams
+maintenance-log.md     dated log of updates, kernels and reboots on the lab
 ```
 
 ## 🔐 Security rules for this repo
